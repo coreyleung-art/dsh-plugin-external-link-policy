@@ -1,0 +1,7 @@
+- insert:
+    - id: external-link-policy
+      name: dsh-plugin-external-link-policy
+      config:
+        logFile: '~/.dsh/external-link.log'
+        queueFile: '~/.dsh/p2-digest-queue.jsonl'
+        channelsFile: '~/.dsh/channels.json'
